@@ -1,1 +1,2 @@
 Esta es mi primera prueba de auditoria SEO
+"Auditoría de Metaetiquetas realizada: OK"
